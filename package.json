@@ -54,7 +54,7 @@
 		"vitest": "^3.2.4"
 	},
 	"volta": {
-		"node": "26.8.2",
+		"node": "26.15.1",
 		"npm": "11.6.2"
 	},
 	"dependencies": {
